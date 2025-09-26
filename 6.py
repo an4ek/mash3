@@ -1,6 +1,7 @@
 import numpy as np
 import pandas as pd
 
+
 print('1 задание')
 df = pd.read_csv(
     "data.txt",

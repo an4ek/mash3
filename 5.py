@@ -2,6 +2,7 @@ import kagglehub
 import pandas as pd
 import os
 
+
 print('1 задание')
 path = kagglehub.dataset_download("gregorut/videogamesales")
 
