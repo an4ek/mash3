@@ -1,7 +1,6 @@
 import numpy as np
 import pandas as pd
 
-
 print('задание')
 polit = pd.read_csv('polit.csv', decimal=',')
 polit = polit.dropna(how='all')
