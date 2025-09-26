@@ -56,7 +56,6 @@ for sex in ['F', 'M']:
 
 print()
 
-
 print('9 задание')
 print(df['Victim Descent'].value_counts()[:1])
 print()

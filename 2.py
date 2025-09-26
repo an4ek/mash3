@@ -4,7 +4,6 @@ import matplotlib
 matplotlib.use('TkAgg')
 import matplotlib.pyplot as plt
 
-# Исходные данные
 data = [["Вжик", "Zipper the Fly", "fly", "0.7"],
         ["Гайка", "Gadget Hackwrench", "mouse", None],
         ["Дейл", "Dale", "chipmunk", "1"],
@@ -35,7 +34,7 @@ print(f"4. Значение в третьей строке, втором сто�
 print()
 
 # 5. Срез строк со второй по четвертую и столбцов с первого по третий
-df1 = df.iloc[1:4, 0:3]  # Строки 1-3 (индексы 1:4), столбцы 0-2 (индексы 0:3)
+df1 = df.iloc[1:4, 0:3]
 print("5. Срез df1 (строки 2-4, столбцы 1-3):")
 print(df1)
 print()
@@ -69,7 +68,5 @@ for i, v in enumerate(y):
 
 plt.tight_layout()
 plt.show()
-
-# Дополнительно выведем информацию о переменных x и y
 print("8. Уникальные значения class (x):", x)
 print("   Частоты значений (y):", y)
